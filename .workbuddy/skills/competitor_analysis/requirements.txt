@@ -1,0 +1,12 @@
+# competitor_analysis 依赖
+# 项目已经提供了 llm_client，基础分析不需要额外依赖
+
+# 全自动化功能需要以下依赖
+# PostgreSQL存储
+psycopg2-binary>=2.9
+python-dateutil>=2.8
+
+# 需要配置bibigpt采集脚本
+# 请将采集脚本放在 scripts/bibigpt/crawl.py
+# 脚本需要接受 --platform <平台> --url <账号URL> --output json 参数
+# 输出JSON格式数据，包含: fans_count, total_posts, avg_likes, recent_posts 等字段

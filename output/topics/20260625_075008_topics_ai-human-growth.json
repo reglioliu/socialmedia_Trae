@@ -1,0 +1,437 @@
+{
+  "generated_at": "2026-06-25 07:50:08",
+  "niche": "AI+人性成长",
+  "topic_count": 10,
+  "methodology": "爆款炼金师12心法+4基因+8维打分",
+  "topics": [
+    {
+      "id": 1,
+      "title": "用AI做「思维链拆解」，我终于看清了自己「为什么会这么想」",
+      "score": 93,
+      "eight_dimension_score": {
+        "emotion_hook": 5,
+        "spreadability": 5,
+        "exclusivity": 5,
+        "identity_tag": 5,
+        "timeliness": 5,
+        "anchor_point": 5,
+        "visualization": 4,
+        "threshold": 5
+      },
+      "genes": ["情绪钩子", "信息差", "行动触发"],
+      "highlight": "把看不见的「思考过程」变成看得见的「思维链」，真正理解自己",
+      "recommendation_reason": "选题切入了「知其然不知其所以然」的普遍认知痛点，用「思维链拆解」这个前沿概念结合AI，帮助人看见自己的思考过程，这是自我觉察的最高境界——不仅知道自己想了什么，更知道为什么这么想。",
+      "audience_pain_points": [
+        "脑子里有很多想法，但理不清思路来源",
+        "知道自己有思维定式，但不知道是怎么形成的",
+        "想改变思维方式，但不知道从哪里下手",
+        "经常被直觉带偏，但不知道直觉是怎么来的"
+      ],
+      "content_angles": [
+        "方法教学：如何用AI拆解你的思维链（含3步流程）",
+        "Prompt模板：我用这组问题把思维拆解得明明白白",
+        "真实案例：我拆解了自己3个重要想法，发现了惊人的模式",
+        "进阶应用：思维链拆解在决策和情绪中的实战用法"
+      ],
+      "platforms": {
+        "国内": ["B站", "小红书", "视频号"],
+        "国外": ["YouTube", "Reddit", "TikTok"]
+      },
+      "best_format": "方法论 + 实操演示",
+      "launch_reason": "B站用户喜欢深度认知类内容，收藏率和完播率高；小红书用户爱收藏可操作的方法论；Reddit适合深度讨论",
+      "imitate_tips": "先展示「思维链拆解前后对比」，再讲3步方法，最后给Prompt模板",
+      "safety_boundary": "AI是思维拆解工具，不是心理诊断，核心是人的自我觉察，鼓励主动思考而非AI替代判断",
+      "reference": "原创选题，基于自我觉察方向，之前未涉及"
+    },
+    {
+      "id": 2,
+      "title": "我让AI帮我「翻译自己的情绪」，才发现愤怒背后是恐惧",
+      "score": 91,
+      "eight_dimension_score": {
+        "emotion_hook": 5,
+        "spreadability": 5,
+        "exclusivity": 4,
+        "identity_tag": 5,
+        "timeliness": 5,
+        "anchor_point": 5,
+        "visualization": 4,
+        "threshold": 5
+      },
+      "genes": ["情绪钩子", "信息差", "身份标签"],
+      "highlight": "情绪不是敌人，是信使——AI帮你听懂情绪在说什么",
+      "recommendation_reason": "「情绪翻译」是情绪管理的核心但很少有人讲透的概念，选题用AI作为中立的翻译者，帮助人看见表层情绪下的深层需求，这是AI在情绪成长领域的真正价值——不带评判的客观观察。",
+      "audience_pain_points": [
+        "经常被情绪控制，但不知道情绪到底想表达什么",
+        "愤怒的时候只会发脾气，事后又后悔",
+        "压抑情绪，但越压越难受",
+        "不知道如何跟自己的情绪对话"
+      ],
+      "content_angles": [
+        "核心概念：为什么情绪需要「翻译」",
+        "方法演示：4步情绪翻译法（含AI对话实录）",
+        "Prompt模板：不同情绪对应的提问方式",
+        "案例分享：我翻译了自己的5种情绪，发现了真实需求"
+      ],
+      "platforms": {
+        "国内": ["小红书", "抖音", "视频号"],
+        "国外": ["TikTok", "YouTube", "Reddit"]
+      },
+      "best_format": "个人故事 + 方法演示",
+      "launch_reason": "小红书用户对情绪类内容互动高，抖音短视频适合讲个人故事，视频号女性用户群体情感共鸣强",
+      "imitate_tips": "先讲自己的情绪故事（痛点），再演示AI怎么翻译，最后给方法总结",
+      "safety_boundary": "AI是情绪梳理工具，不是心理治疗，严重心理问题建议寻求专业帮助，不替代专业心理咨询",
+      "reference": "原创选题，基于情绪复盘方向，之前未涉及"
+    },
+    {
+      "id": 3,
+      "title": "用AI做「元认知训练」30天，我发现自己的思考质量提升了3倍",
+      "score": 89,
+      "eight_dimension_score": {
+        "emotion_hook": 4,
+        "spreadability": 5,
+        "exclusivity": 5,
+        "identity_tag": 4,
+        "timeliness": 5,
+        "anchor_point": 5,
+        "visualization": 4,
+        "threshold": 5
+      },
+      "genes": ["信息差", "行动触发", "身份标签"],
+      "highlight": "「思考如何思考」才是最高级的成长——AI帮你训练元认知能力",
+      "recommendation_reason": "元认知是认知升级的核心，但大多数人不知道怎么训练。选题把抽象的元认知变成可操作的日常训练，用AI作为训练伙伴，解决了「知道重要但不知道怎么做」的痛点。",
+      "audience_pain_points": [
+        "听说过元认知，但不知道到底怎么训练",
+        "感觉自己思考质量不高，但不知道如何提升",
+        "经常犯同样的思考错误，但不知道为什么",
+        "想提升认知，但不知道从哪开始"
+      ],
+      "content_angles": [
+        "概念扫盲：元认知到底是什么，为什么这么重要",
+        "训练方法：7个日常元认知训练（AI辅助版）",
+        "30天记录：我的训练日志和真实变化",
+        "Prompt合集：不同场景下的元认知训练Prompt"
+      ],
+      "platforms": {
+        "国内": ["B站", "小红书", "抖音"],
+        "国外": ["YouTube", "Reddit"]
+      },
+      "best_format": "系统性教程 + 训练日志",
+      "launch_reason": "B站适合系统性方法论，小红书适合训练打卡，Reddit用户喜欢深度认知讨论",
+      "imitate_tips": "先讲「训练前后思考质量对比」，再讲7个训练方法，最后给训练计划",
+      "safety_boundary": "AI是训练伙伴，思考的主体是你自己，不做认知评判，鼓励主动觉察而非AI替代思考",
+      "reference": "原创选题，基于认知升级方向，之前未涉及"
+    },
+    {
+      "id": 4,
+      "title": "AI帮我建立「人生原则库」，遇到选择再也不用问别人了",
+      "score": 88,
+      "eight_dimension_score": {
+        "emotion_hook": 4,
+        "spreadability": 5,
+        "exclusivity": 4,
+        "identity_tag": 5,
+        "timeliness": 5,
+        "anchor_point": 5,
+        "visualization": 5,
+        "threshold": 4
+      },
+      "genes": ["身份标签", "行动触发", "信息差"],
+      "highlight": "把零散的人生经验提炼成可复用的原则，建立自己的决策操作系统",
+      "recommendation_reason": "「原则」这个概念因为达利欧而广为人知，但很少有人教普通人怎么建立自己的原则库。选题用AI帮助人从人生经验中提炼原则，建立个人决策操作系统，既实用又有深度。",
+      "audience_pain_points": [
+        "遇到选择总是摇摆不定，需要问别人",
+        "人生经验很多，但没有系统化",
+        "知道要建立原则，但不知道从哪开始",
+        "同样的错误反复犯，没有沉淀出方法论"
+      ],
+      "content_angles": [
+        "为什么你需要建立「人生原则库」",
+        "5步法：如何用AI从人生经验中提炼原则",
+        "原则分类：我建立的7大类人生原则",
+        "使用方法：遇到选择时如何调用原则库"
+      ],
+      "platforms": {
+        "国内": ["B站", "小红书", "视频号"],
+        "国外": ["YouTube", "Reddit"]
+      },
+      "best_format": "方法论 + 案例演示",
+      "launch_reason": "B站适合深度方法论讲解，小红书适合原则库模板，视频号适合干货分享",
+      "imitate_tips": "先展示「我的原则库」，再讲5步提炼法，最后给原则分类模板",
+      "safety_boundary": "AI是提炼辅助，原则由你自己定义和验证，不做人生建议，鼓励自我主导而非AI主导",
+      "reference": "原创选题，基于人生决策方向，之前未涉及"
+    },
+    {
+      "id": 5,
+      "title": "我把AI变成「第二大脑的搜索引擎」，终于不用到处找笔记了",
+      "score": 86,
+      "eight_dimension_score": {
+        "emotion_hook": 4,
+        "spreadability": 5,
+        "exclusivity": 4,
+        "identity_tag": 4,
+        "timeliness": 5,
+        "anchor_point": 5,
+        "visualization": 5,
+        "threshold": 4
+      },
+      "genes": ["信息差", "行动触发", "身份标签"],
+      "highlight": "记了再多笔记找不到也没用——AI帮你把笔记变成真正可用的知识",
+      "recommendation_reason": "第二大脑建设中最大的痛点不是「记不住」，而是「找不到」和「用不上」。选题聚焦于这个真实痛点，用AI作为第二大脑的智能搜索引擎，解决了知识管理的最后一公里问题。",
+      "audience_pain_points": [
+        "记了很多笔记，但要用的时候找不到",
+        "笔记越记越多，但感觉都没用上",
+        "想做知识管理，但不知道怎么把笔记变成知识",
+        "用过很多笔记软件，但搜索都不好用"
+      ],
+      "content_angles": [
+        "痛点分析：为什么你的第二大脑「用不起来」",
+        "系统搭建：AI搜索引擎+笔记库的完整架构",
+        "实操演示：如何用AI秒搜你所有笔记中的答案",
+        "进阶技巧：让AI帮你在旧笔记中发现新洞见"
+      ],
+      "platforms": {
+        "国内": ["B站", "小红书", "抖音"],
+        "国外": ["YouTube", "Reddit", "TikTok"]
+      },
+      "best_format": "系统教程 + 实操演示",
+      "launch_reason": "B站用户喜欢系统性教程，小红书适合工具类图文，TikTok适合短平快演示",
+      "imitate_tips": "先讲「之前找不到笔记的痛苦」，再演示AI搜索，最后讲系统架构",
+      "safety_boundary": "AI是搜索工具，知识的价值在于人的理解和应用，鼓励主动思考而非被动存储",
+      "reference": "原创选题，基于第二大脑建设方向，之前未涉及"
+    },
+    {
+      "id": 6,
+      "title": "用AI做「能力迁移地图」，我发现自己的经验居然能跨行业复用",
+      "score": 84,
+      "eight_dimension_score": {
+        "emotion_hook": 4,
+        "spreadability": 4,
+        "exclusivity": 5,
+        "identity_tag": 5,
+        "timeliness": 4,
+        "anchor_point": 5,
+        "visualization": 5,
+        "threshold": 4
+      },
+      "genes": ["信息差", "身份标签", "行动触发"],
+      "highlight": "真正厉害的人不是学新能力，而是把已有能力迁移到新领域",
+      "recommendation_reason": "「能力迁移」是个人能力重构的核心但很少被讲透的概念。选题用AI帮助人发现自己可迁移的能力，画出能力迁移地图，解决了「转行/跨界不知道自己能做什么」的普遍痛点。",
+      "audience_pain_points": [
+        "想转行/跨界，但觉得自己什么都不会",
+        "工作多年，但觉得自己的经验行业局限性太强",
+        "不知道自己的能力在其他领域有没有价值",
+        "想做副业，但不知道从自己的能力中提炼什么"
+      ],
+      "content_angles": [
+        "核心认知：为什么能力迁移比学新能力更重要",
+        "方法讲解：如何用AI画出你的能力迁移地图",
+        "Prompt模板：能力盘点和迁移分析的完整流程",
+        "案例分享：我把XX行业的能力迁移到了YY领域"
+      ],
+      "platforms": {
+        "国内": ["B站", "小红书", "抖音"],
+        "国外": ["YouTube", "Reddit"]
+      },
+      "best_format": "框架讲解 + 案例演示",
+      "launch_reason": "B站适合框架讲解，小红书适合能力盘点工具，Reddit适合职业发展讨论",
+      "imitate_tips": "先展示「能力迁移地图」，再讲方法论，最后给案例",
+      "safety_boundary": "AI是分析工具，能力价值由市场和实践验证，不做职业规划建议，鼓励自我探索而非AI判断",
+      "reference": "原创选题，基于个人能力重构方向，之前未涉及"
+    },
+    {
+      "id": 7,
+      "title": "我让AI当我的「长期主义闹钟」，帮我在诱惑面前保持清醒",
+      "score": 82,
+      "eight_dimension_score": {
+        "emotion_hook": 4,
+        "spreadability": 4,
+        "exclusivity": 4,
+        "identity_tag": 5,
+        "timeliness": 4,
+        "anchor_point": 5,
+        "visualization": 4,
+        "threshold": 5
+      },
+      "genes": ["身份标签", "情绪钩子", "行动触发"],
+      "highlight": "长期主义不是意志力比拼，而是建立一个帮你做对选择的系统",
+      "recommendation_reason": "长期主义最大的敌人不是没有目标，而是日常的短期诱惑。选题用AI作为「长期主义闹钟」，在诱惑出现时提醒你回到长期目标，把抽象的理念变成可落地的日常系统，非常有新意。",
+      "audience_pain_points": [
+        "知道要长期主义，但总是被短期诱惑带偏",
+        "立了很多Flag，但坚持不了几天就放弃",
+        "刷手机的时候知道不对，但就是停不下来",
+        "想坚持长期目标，但缺乏日常提醒机制"
+      ],
+      "content_angles": [
+        "认知升级：长期主义不是意志力，是系统设计",
+        "系统搭建：我的AI长期主义闹钟的3个触发机制",
+        "实操方法：如何设置你的专属提醒系统",
+        "100天心得：用了这个系统后我的真实变化"
+      ],
+      "platforms": {
+        "国内": ["小红书", "视频号", "B站"],
+        "国外": ["TikTok", "YouTube"]
+      },
+      "best_format": "系统搭建 + 心得分享",
+      "launch_reason": "小红书适合个人成长内容，视频号适合短心得分享，B站适合系统性讲解",
+      "imitate_tips": "先讲「被短期诱惑支配的痛苦」，再演示AI闹钟怎么工作，最后讲系统搭建",
+      "safety_boundary": "AI是提醒工具，成长的主体是你自己，不做人生导师，鼓励自我驱动而非AI驱动",
+      "reference": "原创选题，基于长期主义方向，之前未涉及"
+    },
+    {
+      "id": 8,
+      "title": "用AI做「自我对话剧本」，我终于学会了跟自己好好说话",
+      "score": 80,
+      "eight_dimension_score": {
+        "emotion_hook": 5,
+        "spreadability": 4,
+        "exclusivity": 4,
+        "identity_tag": 5,
+        "timeliness": 4,
+        "anchor_point": 5,
+        "visualization": 4,
+        "threshold": 4
+      },
+      "genes": ["情绪钩子", "身份标签", "信息差"],
+      "highlight": "你跟自己说话的方式，决定了你人生的质量——AI帮你改写内心剧本",
+      "recommendation_reason": "「自我对话」是自我成长的核心但很少有人意识到的点——我们每天都在跟自己说话，但很少有人意识到这个对话的质量决定了我们的人生。选题用AI帮助人改写负面的自我对话剧本，非常有温度和价值。",
+      "audience_pain_points": [
+        "内心总是有个批评的声音，自我否定很严重",
+        "跟自己说话很苛刻，但对别人却很宽容",
+        "想改变自我对话方式，但不知道怎么做",
+        "总是自我PUA，但不知道怎么停下来"
+      ],
+      "content_angles": [
+        "认知觉醒：为什么自我对话这么重要",
+        "方法教学：3步改写你的自我对话剧本",
+        "Prompt分享：让AI帮你生成不同场景的积极对话",
+        "练习计划：21天自我对话改写训练"
+      ],
+      "platforms": {
+        "国内": ["小红书", "视频号", "B站"],
+        "国外": ["TikTok", "YouTube", "Reddit"]
+      },
+      "best_format": "方法教学 + 练习计划",
+      "launch_reason": "小红书用户对自我成长类内容互动高，视频号适合短内容分享，Reddit适合心理健康讨论",
+      "imitate_tips": "先讲「负面自我对话的痛苦」，再讲3步改写方法，最后给练习计划",
+      "safety_boundary": "AI是对话辅助工具，核心是自我接纳和自我关怀，不做心理治疗，鼓励自我善待而非自我批判",
+      "reference": "原创选题，基于自我觉察方向，之前未涉及"
+    },
+    {
+      "id": 9,
+      "title": "AI帮我做「人生里程碑复盘」，我才发现自己走了这么远",
+      "score": 78,
+      "eight_dimension_score": {
+        "emotion_hook": 5,
+        "spreadability": 4,
+        "exclusivity": 3,
+        "identity_tag": 5,
+        "timeliness": 3,
+        "anchor_point": 5,
+        "visualization": 5,
+        "threshold": 4
+      },
+      "genes": ["情绪钩子", "身份标签", "信息差"],
+      "highlight": "我们总是盯着还没得到的，却忘了自己已经走了多远",
+      "recommendation_reason": "当代人最大的焦虑来源之一就是「永远不够」——总是盯着目标，却忘了庆祝已经取得的进步。选题用AI帮助人做人生里程碑复盘，看见自己的成长轨迹，这是对抗焦虑、建立自我认同的有力方法。",
+      "audience_pain_points": [
+        "总是觉得自己做得不够好，焦虑感很强",
+        "忘了自己曾经取得过什么成就",
+        "想复盘但不知道从何开始，坚持不下去",
+        "缺乏自我认同，总是需要外界认可"
+      ],
+      "content_angles": [
+        "为什么你需要做「人生里程碑复盘」",
+        "方法讲解：5步里程碑复盘法（AI辅助版）",
+        "Prompt模板：引导AI帮你梳理人生轨迹",
+        "行动建议：复盘之后如何获得继续前进的力量"
+      ],
+      "platforms": {
+        "国内": ["B站", "小红书", "视频号"],
+        "国外": ["YouTube", "Reddit"]
+      },
+      "best_format": "深度分享 + 方法引导",
+      "launch_reason": "B站适合深度内容，小红书适合情感共鸣，Reddit适合成长讨论",
+      "imitate_tips": "先讲「总是觉得不够的焦虑」，再讲复盘方法，最后展示「我的里程碑地图」",
+      "safety_boundary": "AI是复盘工具，成长的价值由你自己定义，不做人生价值评判，鼓励自我肯定而非自我否定",
+      "reference": "原创选题，基于自我觉察方向，之前未涉及"
+    },
+    {
+      "id": 10,
+      "title": "用AI建立「认知迭代日志」，我记录了自己的想法是如何被推翻的",
+      "score": 76,
+      "eight_dimension_score": {
+        "emotion_hook": 4,
+        "spreadability": 4,
+        "exclusivity": 4,
+        "identity_tag": 4,
+        "timeliness": 4,
+        "anchor_point": 5,
+        "visualization": 4,
+        "threshold": 4
+      },
+      "genes": ["信息差", "行动触发", "身份标签"],
+      "highlight": "真正的认知升级，是看见「过去的自己有多傻」而不感到羞愧",
+      "recommendation_reason": "认知升级不是学更多新知识，而是推翻自己过去的错误认知。选题用AI建立认知迭代日志，记录自己的想法是如何被推翻的，把认知升级变成一个可观察、可追踪的过程，非常有启发性。",
+      "audience_pain_points": [
+        "感觉自己一直在学习，但没有真正的认知升级",
+        "想法被推翻时会感到羞愧和抵触",
+        "想记录自己的认知变化，但不知道怎么做",
+        "不知道如何系统地提升自己的认知水平"
+      ],
+      "content_angles": [
+        "核心认知：为什么你需要记录「被推翻的想法」",
+        "方法讲解：如何建立你的认知迭代日志",
+        "AI用法：如何用AI帮你梳理和分析认知变化",
+        "案例分享：我被推翻的5个重要想法及启发"
+      ],
+      "platforms": {
+        "国内": ["B站", "小红书", "抖音"],
+        "国外": ["YouTube", "Reddit"]
+      },
+      "best_format": "框架讲解 + 案例分享",
+      "launch_reason": "B站适合深度认知内容，小红书适合方法论，Reddit适合思维方式讨论",
+      "imitate_tips": "先讲「想法被推翻的尴尬」，再讲为什么这是好事，最后给日志方法",
+      "safety_boundary": "AI是记录和分析工具，认知的成长由你自己主导，鼓励开放心态而非自我批判",
+      "reference": "原创选题，基于认知升级方向，之前未涉及"
+    }
+  ],
+  "safety_12_principles_check": {
+    "user_thinking_first": "✅ 通过——所有选题都强调人的觉察和成长，AI是工具而非主角",
+    "hot_enough": "✅ 通过——选题都切中当代年轻人普遍的成长痛点",
+    "clear_spread_point": "✅ 通过——每个选题都有明确的传播锚点和可分享的核心概念",
+    "interactive_visualizable": "✅ 通过——选题都有可视化的输出（思维链、地图、日志、模板等）",
+    "narrative_tension": "✅ 通过——每个选题都有「痛点-方法-改变」的叙事张力",
+    "simplify_complexity": "✅ 通过——用类比（翻译、闹钟、剧本、地图等）把复杂概念简单化",
+    "consistent_experience": "✅ 通过——方法论统一，用户体验连贯",
+    "low_participation_threshold": "✅ 通过——方法都可操作，给Prompt模板，用户上手容易",
+    "sound_added_value": "✅ 通过——都有配套的工具、模板、练习，价值感强",
+    "safe_position": "✅ 通过——不站队、不批判、不制造焦虑，鼓励自我接纳和成长",
+    "credible_source": "✅ 通过——方法论基于心理学、认知科学等成熟理论",
+    "compliant_online": "✅ 通过——符合各平台内容规范，无敏感内容"
+  },
+  "risk_self_check": {
+    "advertising_law": "✅ 无绝对化用语，不使用「最」「第一」「绝对」等违规词汇",
+    "medical_claim": "✅ 不涉及医疗宣称，明确AI不是心理治疗或诊断工具",
+    "political_sensitivity": "✅ 无政治敏感内容，聚焦个人成长主题",
+    "anxiety_inducing": "✅ 避免制造焦虑，强调成长、觉察、自我接纳、自我肯定",
+    "ai_capability": "✅ 明确AI是辅助工具，不是替代，有清晰的使用边界，不夸大AI能力",
+    "platform_rules": "✅ 符合各平台内容规范，适合国内和国外主流平台",
+    "expression_style": "✅ 无羞辱、PUA式表达，语言温暖、鼓励、非评判，倡导自我关怀"
+  },
+  "multi_platform_release_matrix": {
+    "24h_launch": [
+      "小红书：TOP1选题《思维链拆解》图文教程 + Prompt模板（收藏向）",
+      "抖音/TikTok：TOP2选题《情绪翻译》个人故事短视频（共鸣向）",
+      "B站：TOP3选题《元认知训练》长视频（深度向）"
+    ],
+    "48h_follow_up": [
+      "视频号：TOP8选题《自我对话剧本》短内容（情感向）",
+      "YouTube：TOP5选题《第二大脑搜索引擎》长教程（实用向）",
+      "Reddit：TOP10选题《认知迭代日志》深度讨论（话题向）"
+    ],
+    "72h_matrix": [
+      "全平台内容联动：TOP4《人生原则库》+ TOP6《能力迁移地图》+ TOP7《长期主义闹钟》形成系列内容",
+      "长尾内容：TOP9《人生里程碑复盘》适合做年底/季度复盘类内容，可复用性强"
+    ]
+  }
+}

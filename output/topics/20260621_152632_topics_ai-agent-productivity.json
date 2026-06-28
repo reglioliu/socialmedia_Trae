@@ -1,0 +1,76 @@
+[
+  {
+    "title": "AI Agent 如何把内容生产效率提升 10 倍",
+    "heat_score": 92,
+    "score_breakdown": {
+      "trend": 95,
+      "competitor": 88,
+      "audience": 93
+    },
+    "recommendation_reason": "AI Agent 话题持续升温，竞品尚未深度覆盖效率提升维度",
+    "related_keywords": [
+      "AI Agent",
+      "内容生产",
+      "自动化",
+      "效率工具"
+    ],
+    "target_platforms": [
+      "微信公众号",
+      "知乎",
+      "LinkedIn"
+    ],
+    "suggested_formats": [
+      "long_article",
+      "xiaohongshu"
+    ]
+  },
+  {
+    "title": "为什么你的 AI 内容没人看？90% 的人都踩了这 5 个坑",
+    "heat_score": 88,
+    "score_breakdown": {
+      "trend": 90,
+      "competitor": 85,
+      "audience": 89
+    },
+    "recommendation_reason": "避坑类内容点击率高，用户有强痛点共鸣",
+    "related_keywords": [
+      "AI写作",
+      "内容运营",
+      "避坑指南",
+      "自媒体"
+    ],
+    "target_platforms": [
+      "小红书",
+      "知乎",
+      "微信公众号"
+    ],
+    "suggested_formats": [
+      "xiaohongshu",
+      "qa"
+    ]
+  },
+  {
+    "title": "从 0 到 1 搭建 AI 内容流水线：完整实操指南",
+    "heat_score": 85,
+    "score_breakdown": {
+      "trend": 82,
+      "competitor": 88,
+      "audience": 85
+    },
+    "recommendation_reason": "实操类内容收藏率高，适合吸引精准用户",
+    "related_keywords": [
+      "内容流水线",
+      "实操指南",
+      "AI工具",
+      "工作流"
+    ],
+    "target_platforms": [
+      "微信公众号",
+      "知乎"
+    ],
+    "suggested_formats": [
+      "long_article",
+      "tutorial"
+    ]
+  }
+]

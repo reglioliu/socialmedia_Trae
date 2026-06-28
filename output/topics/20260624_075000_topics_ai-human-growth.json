@@ -1,0 +1,421 @@
+{
+  "generated_at": "2026-06-24 07:50:00",
+  "niche": "AI+人性成长",
+  "topic_count": 10,
+  "methodology": "爆款炼金师12心法+4基因+8维打分",
+  "topics": [
+    {
+      "id": 1,
+      "title": "用AI做「人生错题本」，30天后我终于看清了自己的决策模式",
+      "score": 94,
+      "eight_dimension_score": {
+        "emotion_hook": 5,
+        "spreadability": 5,
+        "exclusivity": 4,
+        "identity_tag": 5,
+        "timeliness": 5,
+        "anchor_point": 5,
+        "visualization": 4,
+        "threshold": 5
+      },
+      "genes": ["情绪钩子", "信息差", "行动触发"],
+      "highlight": "把AI变成你的「决策复盘教练」，每一次选择都能成为成长肥料",
+      "recommendation_reason": "选题切入了「人人都会犯错但很少有人会复盘」的普遍痛点，用「错题本」这个人人都懂的类比降低认知门槛，AI作为工具而非主角，真正的价值在于人的觉察和成长，符合人性成长核心主题。",
+      "audience_pain_points": [
+        "做了很多决策后才后悔，但不知道问题出在哪",
+        "想复盘但不知道从何入手，坚持不下去",
+        "陷入「总是犯同样的错误」的循环",
+        "看不清自己的决策盲区和思维定式"
+      ],
+      "content_angles": [
+        "实操教程：如何用AI搭建个人决策错题本（含Prompt模板）",
+        "案例分享：我用这个方法发现了自己的3个决策盲区",
+        "方法论：7类决策错误的复盘框架",
+        "工具组合：AI复盘 + 手动反思的最佳实践"
+      ],
+      "platforms": {
+        "国内": ["B站", "小红书", "视频号"],
+        "国外": ["YouTube", "TikTok"]
+      },
+      "best_format": "实操教程 + 真实案例",
+      "launch_reason": "B站用户喜欢系统性方法论内容，收藏率高；小红书用户爱收藏工具类内容，可做图文系列",
+      "imitate_tips": "先展示「错题本」截图，再讲3个具体案例，最后给Prompt模板，新手1天就能制作",
+      "safety_boundary": "AI是辅助复盘工具，不是心理咨询，不做人生建议，鼓励主动思考而非替代判断",
+      "reference": "原创选题，基于「错题本」类比创新"
+    },
+    {
+      "id": 2,
+      "title": "我让AI帮我「看见自己的优点」，才发现我一直在用短板竞争",
+      "score": 92,
+      "eight_dimension_score": {
+        "emotion_hook": 5,
+        "spreadability": 5,
+        "exclusivity": 4,
+        "identity_tag": 5,
+        "timeliness": 5,
+        "anchor_point": 5,
+        "visualization": 4,
+        "threshold": 5
+      },
+      "genes": ["情绪钩子", "身份标签", "信息差"],
+      "highlight": "AI帮你挖掘被自己忽略的优势，停止内耗式自我否定",
+      "recommendation_reason": "切入了当代人普遍的「自我怀疑」和「内耗」痛点，用AI作为「第三视角」帮助人看见自己，这是AI真正的核心价值——不是替代人，而是让人更了解自己。",
+      "audience_pain_points": [
+        "总是看到自己的缺点，看不到自己的优点",
+        "羡慕别人的能力，觉得自己一无是处",
+        "用自己不擅长的事跟别人比，越比越焦虑",
+        "不知道自己的核心竞争力在哪"
+      ],
+      "content_angles": [
+        "方法教学：5个Prompt让AI帮你做优势挖掘",
+        "个人故事：我是如何从自卑到找到自己的优势赛道",
+        "避坑指南：3个常见的「自我认知误区",
+        "行动清单：找到优势后如何落地应用"
+      ],
+      "platforms": {
+        "国内": ["小红书", "抖音", "视频号"],
+        "国外": ["TikTok", "Reddit"]
+      },
+      "best_format": "个人故事 + 实操方法",
+      "launch_reason": "小红书情感共鸣强，抖音短视频适合讲个人故事，Reddit适合深度讨论",
+      "imitate_tips": "先讲自己的故事（痛点），再演示AI怎么帮你，最后给具体方法",
+      "safety_boundary": "AI分析仅供参考，每个人的价值由自己定义，不做人生价值评判，鼓励自我接纳而非AI定义",
+      "reference": "原创选题，基于自我觉察方向"
+    },
+    {
+      "id": 3,
+      "title": "用AI做「每周认知体检」，我才发现自己每天都在重复同样的思维陷阱",
+      "score": 90,
+      "eight_dimension_score": {
+        "emotion_hook": 4,
+        "spreadability": 5,
+        "exclusivity": 5,
+        "identity_tag": 4,
+        "timeliness": 5,
+        "anchor_point": 5,
+        "visualization": 4,
+        "threshold": 5
+      },
+      "genes": ["信息差", "行动触发", "身份标签"],
+      "highlight": "像做体检一样定期检查你的思维质量，发现看不见的认知盲区",
+      "recommendation_reason": "「认知升级」是成长类内容的高价值方向，用「体检」这个类比非常有画面感，用户容易理解和传播。AI作为客观观察者，帮助人看见自己的思维模式，这是AI在成长领域的独特价值。",
+      "audience_pain_points": [
+        "感觉自己一直在原地打转，但不知道为什么",
+        "每天很忙但没有成长，陷入低水平勤奋",
+        "容易被别人的观点带节奏，没有独立思考能力",
+        "不知道自己的思维有什么问题"
+      ],
+      "content_angles": [
+        "框架介绍：认知体检的6个维度",
+        "Prompt分享：我用这组问题发现了自己的思维陷阱",
+        "案例拆解：3个常见的思维盲区",
+        "训练方法：如何建立定期认知体检习惯"
+      ],
+      "platforms": {
+        "国内": ["B站", "小红书", "抖音"],
+        "external": ["YouTube", "Reddit"]
+      },
+      "best_format": "框架讲解 + 案例拆解",
+      "launch_reason": "B站适合深度方法论，抖音适合碎片化知识点拆解，Reddit适合讨论",
+      "imitate_tips": "先讲「认知体检表」，再讲3个常见陷阱，最后给行动清单",
+      "safety_boundary": "AI是认知工具，不是诊断工具，不做心理诊断，鼓励独立思考而非AI替代思考",
+      "reference": "原创选题，基于认知升级方向"
+    },
+    {
+      "id": 4,
+      "title": "我把AI变成「反内耗辩论队」，30分钟拆解一个情绪死结",
+      "score": 89,
+      "eight_dimension_score": {
+        "emotion_hook": 5,
+        "spreadability": 5,
+        "exclusivity": 4,
+        "identity_tag": 5,
+        "timeliness": 4,
+        "anchor_point": 5,
+        "visualization": 4,
+        "threshold": 5
+      },
+      "genes": ["情绪钩子", "行动触发", "信息差"],
+      "highlight": "让不同角度拆解情绪，不再在脑子里反复想同一个问题",
+      "recommendation_reason": "「内耗」是当代年轻人最大的痛点之一，选题用「辩论队」这个有趣的类比，把抽象的情绪问题变成可操作的方法，既有新意又实用。",
+      "audience_pain_points": [
+        "一件小事在脑子里反复想，停不下来",
+        "明知道没用但控制不住内耗",
+        "情绪来了不知道怎么跟自己对话",
+        "想不通的问题越想越焦虑"
+      ],
+      "content_angles": [
+        "方法演示：如何用AI搭建你的辩论队拆解情绪",
+        "Prompt模板：5个不同角度的提问方式",
+        "真实案例：我用这个方法解决了3个内耗问题",
+        "进阶技巧：什么时候用这个方法最有效"
+      ],
+      "platforms": {
+        "国内": ["小红书", "视频号", "抖音"],
+        "external": ["TikTok", "YouTube"]
+      },
+      "best_format": "方法演示 + 真实案例",
+      "launch_reason": "小红书用户对情绪类内容互动高，视频号适合女性用户多，TikTok适合短平快演示",
+      "imitate_tips": "先讲自己的内耗故事，再演示方法，最后给模板",
+      "safety_boundary": "AI是情绪梳理工具，不是心理治疗，严重心理问题建议寻求专业帮助，不替代专业心理咨询",
+      "reference": "原创选题，基于情绪复盘方向"
+    },
+    {
+      "id": 5,
+      "title": "用AI搭建「第二大脑」6个月，我终于不用记住所有事情了",
+      "score": 87,
+      "eight_dimension_score": {
+        "emotion_hook": 4,
+        "spreadability": 5,
+        "exclusivity": 3,
+        "identity_tag": 4,
+        "timeliness": 5,
+        "anchor_point": 5,
+        "visualization": 5,
+        "threshold": 4
+      },
+      "genes": ["信息差", "行动触发", "身份标签"],
+      "highlight": "把大脑从「存储」变成「CPU」，专注于真正重要的思考",
+      "recommendation_reason": "第二大脑是知识管理领域的热门方向，结合AI是当前热点。选题强调「解放大脑」而不是「记录一切」，关注点从工具转向人的解放，更有温度和价值。",
+      "audience_pain_points": [
+        "要记的事情太多，大脑不够用",
+        "重要的想法转眼就忘",
+        "想建知识体系但不知道从哪开始",
+        "用过很多笔记软件但还是混乱"
+      ],
+      "content_angles": [
+        "系统搭建：我的AI第二大脑的4个核心模块",
+        "避坑指南：90%的人建第二大脑都会踩的坑",
+        "实操演示：如何用AI自动整理你的笔记",
+        "使用心得：6个月使用后的真实感受"
+      ],
+      "platforms": {
+        "国内": ["B站", "小红书", "抖音"],
+        "external": ["YouTube", "Reddit"]
+      },
+      "best_format": "系统教程 + 实操演示",
+      "launch_reason": "B站用户喜欢系统性教程，小红书适合图文步骤，YouTube适合长视频演示",
+      "imitate_tips": "先展示成果（我之前多乱，现在多清爽），再讲4个模块，最后给具体步骤",
+      "safety_boundary": "AI是辅助工具，核心是人的思考，不是替代人的判断，鼓励主动思考而非被动存储",
+      "reference": "原创选题，基于第二大脑建设方向"
+    },
+    {
+      "id": 6,
+      "title": "AI帮我画了一张「长期主义路线图」，我才知道每天该做什么",
+      "score": 85,
+      "eight_dimension_score": {
+        "emotion_hook": 4,
+        "spreadability": 5,
+        "exclusivity": 4,
+        "identity_tag": 5,
+        "timeliness": 4,
+        "anchor_point": 5,
+        "visualization": 5,
+        "threshold": 4
+      },
+      "genes": ["身份标签", "行动触发", "信息差"],
+      "highlight": "把模糊的「想要」变成具体的「每天做什么」，不再迷茫中找到方向感",
+      "recommendation_reason": "「长期主义」是很多人想做但不知道怎么做的话题，选题把抽象的概念变成可操作的「路线图」，解决了「知道但做不到」的痛点。",
+      "audience_pain_points": [
+        "知道要长期主义，但不知道从哪开始",
+        "每天很忙但不知道在忙什么",
+        "想做的事太多，不知道优先级在哪",
+        "容易被短期诱惑干扰，坚持不下去"
+      ],
+      "content_angles": [
+        "方法讲解：长期主义路线图的5个层级",
+        "实操演示：如何用AI帮你画这张图",
+        "案例分享：我用这张图规划了未来3年",
+        "执行技巧：如何把大目标拆成每天的行动"
+      ],
+      "platforms": {
+        "国内": ["B站", "小红书", "视频号"],
+        "external": ["YouTube", "Reddit"]
+      },
+      "best_format": "方法论 + 案例分享",
+      "launch_reason": "B站适合深度方法论，小红书适合图文总结，视频号适合干货分享",
+      "imitate_tips": "先展示「路线图」，再讲5个层级，最后给执行方法",
+      "safety_boundary": "AI是规划辅助，人生由自己决定，不做人生规划师，鼓励自我主导而非AI主导",
+      "reference": "原创选题，基于长期主义方向"
+    },
+    {
+      "id": 7,
+      "title": "用AI做「能力资产负债表」，我看清了自己真正的竞争力在哪",
+      "score": 83,
+      "eight_dimension_score": {
+        "emotion_hook": 4,
+        "spreadability": 4,
+        "exclusivity": 5,
+        "identity_tag": 5,
+        "timeliness": 4,
+        "anchor_point": 5,
+        "visualization": 5,
+        "threshold": 4
+      },
+      "genes": ["信息差", "身份标签", "行动触发"],
+      "highlight": "像管理财务一样管理你的能力，知道「投资」什么，「止损」什么",
+      "recommendation_reason": "用「资产负债表」这个金融类比来讲个人能力管理，非常有新意。选题把抽象的能力变成可量化的资产，帮助人看清自己的竞争力。",
+      "audience_pain_points": [
+        "学了很多东西但不知道哪些有用",
+        "不知道自己的核心竞争力是什么",
+        "时间花在哪里都不知道值不值",
+        "想提升但不知道方向在哪"
+      ],
+      "content_angles": [
+        "框架介绍：能力资产负债表的4个象限",
+        "自测方法：如何给自己的能力做盘点",
+        "决策工具：用AI帮你分析能力资产",
+        "行动指南：盘点之后如何优化配置"
+      ],
+      "platforms": {
+        "国内": ["B站", "小红书", "抖音"],
+        "external": ["YouTube", "Reddit"]
+      },
+      "best_format": "框架讲解 + 自测工具",
+      "launch_reason": "B站适合框架讲解，小红书适合自测工具，Reddit适合深度讨论",
+      "imitate_tips": "先讲框架，再演示自测，最后给行动指南",
+      "safety_boundary": "AI是分析工具，能力价值由市场和实践验证，不做职业规划建议，鼓励自我探索而非AI判断",
+      "reference": "原创选题，基于个人能力重构方向"
+    },
+    {
+      "id": 8,
+      "title": "我让AI当我的「成长 accountability partner」，坚持了100天",
+      "score": 81,
+      "eight_dimension_score": {
+        "emotion_hook": 4,
+        "spreadability": 4,
+        "exclusivity": 4,
+        "identity_tag": 5,
+        "timeliness": 4,
+        "anchor_point": 5,
+        "visualization": 4,
+        "threshold": 5
+      },
+      "genes": ["身份标签", "情绪钩子", "行动触发"],
+      "highlight": "找一个不会抱怨、不会judge你的成长伙伴，帮你坚持下去",
+      "recommendation_reason": "「坚持不下去」是很多人的痛点， accountability partner（ accountability伙伴）是国外很火的概念，但国内很少有人讲。选题用AI当这个角色，既有新意又解决了「找不到伙伴」的问题。",
+      "audience_pain_points": [
+        "想坚持一件事但总是半途而废",
+        "没有人监督就容易偷懒",
+        "怕自己做不好被别人笑话",
+        "想找人 accountability但找不到合适的伙伴"
+      ],
+      "content_angles": [
+        "方法介绍：如何设置你的AI accountability伙伴",
+        "Prompt模板：不同场景下的对话方式",
+        "100天心得：我用这个方法坚持下来的经验",
+        "进阶技巧：如何让AI伙伴更有效"
+      ],
+      "platforms": {
+        "国内": ["小红书", "视频号", "B站"],
+        "external": ["TikTok", "YouTube"]
+      },
+      "best_format": "心得分享 + 方法介绍",
+      "launch_reason": "小红书适合个人成长内容互动高，视频号适合短心得，B站适合长视频分享",
+      "imitate_tips": "先讲100天前后的变化，再讲怎么设置，最后给模板",
+      "safety_boundary": "AI是辅助伙伴，成长的主体是你自己，不做人生导师，鼓励自我驱动而非AI驱动",
+      "reference": "原创选题，基于个人成长方向"
+    },
+    {
+      "id": 9,
+      "title": "用AI做「价值观澄清」，我终于知道自己「真正想要什么",
+      "score": 79,
+      "eight_dimension_score": {
+        "emotion_hook": 5,
+        "spreadability": 4,
+        "exclusivity": 4,
+        "identity_tag": 5,
+        "timeliness": 3,
+        "anchor_point": 5,
+        "visualization": 4,
+        "threshold": 4
+      },
+      "genes": ["情绪钩子", "身份标签", "信息差"],
+      "highlight": "不再随波逐流，找到自己真正的人生锚点",
+      "recommendation_reason": "「不知道自己想要什么」是很多人的深层困惑，选题用AI帮助人做价值观澄清，这是AI在成长领域最有价值的应用之一——帮助人更了解自己。",
+      "audience_pain_points": [
+        "别人说的都有道理，但自己不知道要什么",
+        "做了很多选择但都不开心",
+        "随波逐流，没有自己的方向",
+        "想做自己但不知道自己是谁"
+      ],
+      "content_angles": [
+        "方法介绍：价值观澄清的5个步骤",
+        "Prompt分享：我用这组问题找到了自己的核心价值观",
+        "案例分享：澄清后我的人生发生了什么变化",
+        "行动指南：找到价值观后如何落地"
+      ],
+      "platforms": {
+        "国内": ["B站", "小红书", "视频号"],
+        "external": ["YouTube", "Reddit"]
+      },
+      "best_format": "深度分享 + 方法引导",
+      "launch_reason": "B站适合深度内容，小红书适合情感共鸣，Reddit适合讨论",
+      "imitate_tips": "先讲自己的困惑，再讲澄清方法，最后讲变化",
+      "safety_boundary": "AI是引导工具，价值观由你自己定义，不做价值观输出，鼓励自我探索而非AI定义",
+      "reference": "原创选题，基于自我觉察方向"
+    },
+    {
+      "id": 10,
+      "title": "AI帮我建立「人生决策树」，重大选择不再纠结",
+      "score": 77,
+      "eight_dimension_score": {
+        "emotion_hook": 4,
+        "spreadability": 4,
+        "exclusivity": 4,
+        "identity_tag": 5,
+        "timeliness": 4,
+        "anchor_point": 5,
+        "visualization": 5,
+        "threshold": 4
+      },
+      "genes": ["信息差", "行动触发", "身份标签"],
+      "highlight": "把模糊的纠结变成清晰的决策框架，重大选择不再拍脑袋",
+      "recommendation_reason": "「选择困难」是很多人的通病，选题用「决策树」这个经典的管理工具，结合AI帮助人做重大人生决策，既有方法论又有实操性。",
+      "audience_pain_points": [
+        "重大选择总是纠结，拿不定主意",
+        "选了之后又后悔，觉得选另一个会更好",
+        "不知道如何权衡利弊，信息太多不知道看什么",
+        "害怕选错了怎么办，焦虑未来"
+      ],
+      "content_angles": [
+        "框架讲解：人生决策树的3个核心维度",
+        "实操演示：如何用AI帮你画决策树",
+        "案例分享：我用这个方法做了3个重大选择",
+        "避坑指南：决策时最容易犯的5个错误"
+      ],
+      "platforms": {
+        "国内": ["B站", "小红书", "抖音"],
+        "external": ["YouTube", "Reddit"]
+      },
+      "best_format": "框架讲解 + 案例演示",
+      "launch_reason": "B站适合系统性讲解，小红书适合决策框架图，抖音适合案例分享",
+      "imitate_tips": "先讲决策树框架，再演示怎么用AI，最后给案例",
+      "safety_boundary": "AI是决策辅助工具，最终决定由你自己做，不替你做决定，鼓励独立决策而非AI决策",
+      "reference": "原创选题，基于人生决策方向"
+    }
+  ],
+  "safety_12_principles_check": {
+    "user_thinking_first": "✅ 通过",
+    "hot_enough": "✅ 通过",
+    "clear_spread_point": "✅ 通过",
+    "interactive_visualizable": "✅ 通过",
+    "narrative_tension": "✅ 通过",
+    "simplify_complexity": "✅ 通过",
+    "consistent_experience": "✅ 通过",
+    "low_participation_threshold": "✅ 通过",
+    "sound_added_value": "✅ 通过",
+    "safe_position": "✅ 通过",
+    "credible_source": "✅ 通过",
+    "compliant_online": "✅ 通过"
+  },
+  "risk_self_check": {
+    "advertising_law": "✅ 无绝对化用语，合规",
+    "medical_claim": "✅ 不涉及医疗宣称",
+    "political_sensitivity": "✅ 无政治敏感内容",
+    "anxiety_inducing": "✅ 避免制造焦虑，强调成长和觉察",
+    "ai_capability": "✅ 明确AI是工具，不是替代，有边界",
+    "platform_rules": "✅ 符合各平台内容规范",
+    "expression_style": "✅ 无羞辱、PUA式表达，鼓励自我接纳"
+  }
+}

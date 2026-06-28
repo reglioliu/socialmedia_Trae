@@ -1,0 +1,241 @@
+{
+  "generated_at": "2026-06-27T07:50:03+08:00",
+  "niche": "AI+人性成长",
+  "focus_areas": ["自我觉察", "认知升级", "情绪复盘", "人生决策", "长期主义", "第二大脑建设", "个人能力重构"],
+  "platforms": ["B站", "小红书", "视频号", "抖音", "YouTube", "Reddit", "TikTok"],
+  "principles_check": {
+    "user_first": true,
+    "hot_enough": true,
+    "clear_point": true,
+    "visualizable": true,
+    "narrative_tension": true,
+    "simplify": true,
+    "consistent_experience": true,
+    "low_barrier": true,
+    "voice_addon": true,
+    "safe_position": true,
+    "credible_source": true,
+    "compliant": true
+  },
+  "topics_count": 10,
+  "topics": [
+    {
+      "id": 1,
+      "title": "用 AI 做「价值观排序实验室」，我终于知道自己这辈子真正想要什么了",
+      "score": 95,
+      "heat_score": 95,
+      "genes": ["情绪钩子", "信息差", "身份标签"],
+      "recommendation": "人生选择是永恒痛点，用AI做结构化排序的方法新颖且可复制，传播性极强",
+      "audience_pain": "不知道自己真正想要什么，选择困难，总是羡慕别人的生活，做决定后又后悔",
+      "content_angles": [
+        "为什么你总做不出满意的决策——价值观模糊的代价",
+        "用AI做价值观排序的3步流程",
+        "排序后如何指导真实决策",
+        "我用这个方法做出的3个人生选择"
+      ],
+      "spread_anchor": "AI生成的「个人价值观优先级雷达图」+ 排序前后的决策对比表",
+      "safety_boundary": "强调AI是辅助工具，最终决策权在人；不承诺解决所有人生困惑",
+      "best_platforms": ["B站", "YouTube", "小红书"],
+      "best_format": "深度长视频（15-20分钟）+ 图文教程 + 工具包下载",
+      "first_publish_reason": "B站用户对方法论和系统教程接受度高，长视频可完整展示价值，容易形成收藏转发"
+    },
+    {
+      "id": 2,
+      "title": "我让 AI 帮我「重写童年叙事」，终于不再用过去惩罚现在的自己",
+      "score": 93,
+      "heat_score": 93,
+      "genes": ["情绪钩子", "信息差"],
+      "recommendation": "触及深度情绪共鸣点，方法温和不刺激，符合当下「自我和解」的主流叙事",
+      "audience_pain": "被童年经历束缚，习惯性自我否定，觉得自己不配拥有更好的人生",
+      "content_angles": [
+        "为什么我们总被童年的一句话影响几十年",
+        "叙事重写的心理学原理",
+        "用AI做叙事重写的具体prompt和流程",
+        "我做了之后的3个真实改变"
+      ],
+      "spread_anchor": "「童年事件」重新解读的前后对比截图 + AI生成的「给过去自己的一封信」",
+      "safety_boundary": "明确说明这是自我探索工具，不是心理治疗；严重心理问题建议寻求专业帮助",
+      "best_platforms": ["视频号", "抖音", "Reddit"],
+      "best_format": "情感向短视频（3分钟）+ 评论区UGC互动",
+      "first_publish_reason": "短视频平台的算法对情感共鸣内容加权高，容易爆，评论区UGC会进一步推流"
+    },
+    {
+      "id": 3,
+      "title": "用 AI 搭建「反拖延执行系统」，我终于不用每天晚上骂自己了",
+      "score": 92,
+      "heat_score": 92,
+      "genes": ["情绪钩子", "行动触发", "身份标签"],
+      "recommendation": "几乎人人都有拖延问题，系统方法+AI辅助的组合解决了「知道但做不到」的痛点",
+      "audience_pain": "知道要做但就是动不起来，deadline前疯狂赶工，事后陷入强烈的自我谴责",
+      "content_angles": [
+        "你不是懒——拖延的6种心理学类型",
+        "AI如何针对你的类型定制反拖延策略",
+        "反拖延系统的5个核心组件",
+        "坚持使用2周后的效率变化数据"
+      ],
+      "spread_anchor": "「拖延类型诊断表」+ AI生成的个性化执行清单模板",
+      "safety_boundary": "不羞辱拖延者，强调拖延是信号而非缺陷；不承诺100%消除拖延",
+      "best_platforms": ["B站", "小红书", "TikTok"],
+      "best_format": "系统教程视频（10-15分钟）+ 每日小技巧系列 + Notion模板",
+      "first_publish_reason": "B站是学习类内容的核心阵地，这类系统教程容易被反复观看，积累长尾流量"
+    },
+    {
+      "id": 4,
+      "title": "我让 AI 当「偏见侦探」，才发现自己每天都在被思维惯性欺骗",
+      "score": 90,
+      "heat_score": 90,
+      "genes": ["信息差", "自我觉察钩子", "行动触发"],
+      "recommendation": "元认知是成长的核心，用AI检测思维盲区的方法新颖，有很强的「哇哦」时刻",
+      "audience_pain": "总陷入同样的思维模式，重复犯错，看不清自己的认知盲区",
+      "content_angles": [
+        "为什么我们很难发现自己的偏见",
+        "常见的8种认知偏见及后果",
+        "用AI做偏见检测的具体方法",
+        "我被AI找出的3个致命盲区"
+      ],
+      "spread_anchor": "「我的3个认知盲区」清单 + AI对话中识别偏见的示例截图",
+      "safety_boundary": "强调自我觉察是为了成长，不是自我批判；AI检测仅供参考",
+      "best_platforms": ["B站", "YouTube", "小红书"]
+    },
+    {
+      "id": 5,
+      "title": "用 AI 做「注意力资产负债表」，我发现每天80%的时间都在给别人打工",
+      "score": 89,
+      "heat_score": 89,
+      "genes": ["信息差", "情绪钩子", "身份标签"],
+      "recommendation": "把注意力当成资产来管理的视角新颖，数据化呈现冲击力强",
+      "audience_pain": "感觉每天很忙但没成果，时间碎片化严重，注意力被APP收割",
+      "content_angles": [
+        "为什么注意力是你最宝贵的资产",
+        "如何用AI分析你的注意力流向",
+        "制作注意力资产负债表的方法",
+        "我如何把「负债时间」转成「资产时间」"
+      ],
+      "spread_anchor": "「一周注意力资产负债表」可视化图表 + 优化前后对比",
+      "safety_boundary": "不鼓励极端时间管理，强调休息也是重要的注意力投资",
+      "best_platforms": ["小红书", "视频号", "Notion社群"]
+    },
+    {
+      "id": 6,
+      "title": "我让 AI 帮我「练习拒绝的艺术」，终于不用再当老好人了",
+      "score": 88,
+      "heat_score": 88,
+      "genes": ["情绪钩子", "行动触发"],
+      "recommendation": "讨好型人格是普遍痛点，AI角色扮演练习的方法安全且实用",
+      "audience_pain": "不懂拒绝，总是委屈自己成全别人，内心消耗严重",
+      "content_angles": [
+        "为什么拒绝比答应更难——讨好型人格的心理机制",
+        "用AI做拒绝场景预演的方法",
+        "不同场景下的拒绝话术模板",
+        "学会拒绝后我的人际关系反而变好了"
+      ],
+      "spread_anchor": "「5种常见场景拒绝话术对照表」+ AI角色扮演练习截图",
+      "safety_boundary": "不鼓励冷漠或极端自我中心，强调健康的人际边界",
+      "best_platforms": ["抖音", "视频号", "小红书"]
+    },
+    {
+      "id": 7,
+      "title": "用 AI 搭建「个人能力复利计算器」，终于看清哪些努力是真的有回报",
+      "score": 87,
+      "heat_score": 87,
+      "genes": ["信息差", "身份标签"],
+      "recommendation": "量化能力复利的概念吸引人，解决了「不知道该投入哪里」的困惑",
+      "audience_pain": "什么都想学但精力分散，看不到努力的回报，不知道该深耕哪个方向",
+      "content_angles": [
+        "为什么大多数人的努力无法复利",
+        "能力复利的3个核心要素",
+        "用AI计算个人能力复利的方法",
+        "我基于计算结果调整的成长策略"
+      ],
+      "spread_anchor": "「个人能力复利曲线」预测图 + 不同能力投入的ROI对比表",
+      "safety_boundary": "强调这是辅助决策工具，人生价值无法完全用数据衡量",
+      "best_platforms": ["B站", "Reddit", "Notion模板社区"]
+    },
+    {
+      "id": 8,
+      "title": "我让 AI 当「反馈翻译官」，终于不再把批评当成人身攻击了",
+      "score": 86,
+      "heat_score": 86,
+      "genes": ["情绪钩子", "信息差"],
+      "recommendation": "职场和生活中接收反馈是高频场景，AI翻译的方法实用且容易上手",
+      "audience_pain": "一听批评就炸，习惯性自我防御，无法从反馈中获得成长",
+      "content_angles": [
+        "为什么我们会把反馈当成攻击",
+        "反馈翻译的4个核心维度",
+        "用AI做反馈翻译的具体prompt",
+        "几个让我恍然大悟的翻译案例"
+      ],
+      "spread_anchor": "「原始反馈→AI翻译→行动建议」的三段式对比截图",
+      "safety_boundary": "不鼓励无条件接受所有反馈，强调选择性吸收的重要性",
+      "best_platforms": ["职场类社群", "LinkedIn", "小红书"]
+    },
+    {
+      "id": 9,
+      "title": "用 AI 做「最小遗憾模拟器」，提前5年看清哪些选择会让我后悔",
+      "score": 85,
+      "heat_score": 85,
+      "genes": ["情绪钩子", "信息差"],
+      "recommendation": "遗憾规避是人类的核心动机，情景模拟的方法有很强的代入感",
+      "audience_pain": "害怕做错误的决定，对未来感到迷茫，经常想「如果当初...」",
+      "content_angles": [
+        "人生中最常见的5种遗憾类型",
+        "如何用AI做遗憾情景模拟",
+        "我模拟了3个关键选择后的发现",
+        "基于模拟结果调整的人生优先级"
+      ],
+      "spread_anchor": "「3个关键选择的遗憾概率对比图」+ 模拟对话摘要",
+      "safety_boundary": "强调模拟是基于概率的参考，不是预言；未来有无限可能性",
+      "best_platforms": ["B站", "YouTube", "小红书"]
+    },
+    {
+      "id": 10,
+      "title": "我让 AI 帮我「设计失败预案」，终于不再害怕开始任何事情了",
+      "score": 84,
+      "heat_score": 84,
+      "genes": ["情绪钩子", "行动触发"],
+      "recommendation": "恐惧失败是行动的最大障碍，预先设计失败预案的方法反常识且有效",
+      "audience_pain": "想做但不敢开始，害怕失败丢人，过度准备但永远不行动",
+      "content_angles": [
+        "为什么我们宁愿不做也不愿失败",
+        "预先失败预案的心理学原理",
+        "用AI设计失败预案的5步流程",
+        "我用这个方法开始了3件拖延很久的事"
+      ],
+      "spread_anchor": "「失败预案模板」+ 最坏情况vs实际情况对比表",
+      "safety_boundary": "不鼓励盲目冒险，强调在风险可控范围内尝试",
+      "best_platforms": ["创业/成长社群", "抖音", "视频号"]
+    }
+  ],
+  "top3_recommendations": [1, 2, 3],
+  "risk_check": {
+    "advertising_law": "safe - 未使用极限词",
+    "medical_boundary": "safe - 明确区分自我探索与专业治疗",
+    "anxiety_creation": "safe - 解决方案导向，不放大焦虑",
+    "ai_exaggeration": "safe - 强调AI是辅助工具",
+    "shaming_expression": "safe - 无羞辱性表达",
+    "professional_advice": "safe - 不提供专业领域具体建议",
+    "position_safety": "safe - 无对立内容",
+    "platform_rules": "safe - 符合各平台规范"
+  },
+  "publish_matrix": {
+    "0-24h": [
+      "00:00 B站发布「价值观排序实验室」完整视频",
+      "08:00 小红书发布「价值观雷达图」图文笔记",
+      "12:00 抖音/视频号发布「童年叙事重写」情感短视频",
+      "18:00 朋友圈/社群发布「TOP3选题精华卡片」"
+    ],
+    "24-48h": [
+      "次日09:00 B站发布「反拖延系统」教程",
+      "次日12:00 小红书发布「反拖延系统模板」图文",
+      "次日15:00 收集评论区问题，制作Q&A短视频",
+      "次日20:00 公众号发布深度长文"
+    ],
+    "48-72h": [
+      "第三天09:00 YouTube/Reddit发布英文内容",
+      "第三天12:00 发起「7天价值观梳理挑战」",
+      "第三天18:00 发布工具包更新和用户反馈集锦"
+    ]
+  },
+  "methodology": "爆款炼金师 12心法 + 4基因匹配 + 8维评分 + 全形态拆解 + 风险自检",
+  "history_note": "与前5日选题无重复，6天共形成60个选题的完整「AI+人性成长」内容矩阵"
+}

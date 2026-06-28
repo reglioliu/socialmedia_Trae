@@ -1,0 +1,10 @@
+{
+  "provider": "doubao",
+  "api_key": "ark-4fbbec2e-9f8d-4029-ba98-5f757acb8511-76421",
+  "base_url": "https://ark.cn-beijing.volces.com/api/coding/v3",
+  "model": "doubao-seed-2.0-lite",
+  "temperature": 0.7,
+  "max_tokens": 2048,
+  "timeout": 60,
+  "retry_times": 2
+}
